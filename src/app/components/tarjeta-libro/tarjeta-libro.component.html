@@ -1,0 +1,24 @@
+<div class="libros-grid">
+  
+  @for (libro of listaLibros; track libro.titulo) {
+    <div class="card-container">
+      <div class="card-header">
+        <span class="badge">{{ libro.genero }}</span>
+        <h2>{{ libro.titulo }}</h2>
+        <p class="author">Por: <strong>{{ libro.autor }}</strong></p>
+      </div>
+      
+      <div class="card-body">
+        <p class="synopsis">{{ libro.sinopsis }}</p>
+      </div>
+      
+      <div class="card-footer">
+        <span class="pages">📖 {{ libro.paginas }} páginas</span>
+        <span [class]="libro.disponible ? 'status available' : 'status unavailable'">
+          {{ libro.disponible ? 'Disponible' : 'Prestado' }}
+        </span>
+      </div>
+    </div>
+  }
+
+</div>

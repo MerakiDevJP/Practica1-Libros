@@ -1,0 +1,83 @@
+.libros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.card-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  padding: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  border-top: 5px solid #2ecc71;
+  margin: 20px auto;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.card-container:hover {
+  transform: translateY(-3px);
+}
+
+.badge {
+  background-color: #e8f8f5;
+  color: #117a65;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 1.35rem;
+  margin: 12px 0 6px 0;
+  line-height: 1.3;
+}
+
+.author {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.synopsis {
+  color: #566573;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eaeded;
+  padding-top: 14px;
+  font-size: 0.85rem;
+}
+
+.pages {
+  color: #7f8c8d;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.available {
+  background-color: #d4efdf;
+  color: #196f3d;
+}
+
+.unavailable {
+  background-color: #fadbd8;
+  color: #78281f;
+}
